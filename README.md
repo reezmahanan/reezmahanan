@@ -308,6 +308,13 @@ I am an **Information Technology Undergraduate (NDT)** at the **Institute of Tec
 
 <br/>
 
+<!-- GitHub Streak -->
+<a href="https://github.com/reezmahanan">
+  <img src="https://streak-stats.demolab.com/?user=reezmahanan&theme=radical&hide_border=true&background=0d1117" alt="GitHub Streak" height="170"/>
+</a>
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reezmahanan/reezmahanan/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reezmahanan/reezmahanan/output/github-contribution-grid-snake.svg">
