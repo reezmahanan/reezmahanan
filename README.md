@@ -330,6 +330,6 @@ I am an **Information Technology Undergraduate (NDT)** at the **Institute of Tec
 <!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=95&color=gradient&customColorList=6,11,20&section=footer" width="100%"/>
 
-<sub>&copy; 2026 Reezma Hanan &bull; IT Undergraduate, Institute of Technology, University of Moratuwa &bull; Sri Lanka</sub>
+<sub>&copy; 2027 Reezma Hanan &bull; IT Undergraduate, Institute of Technology, University of Moratuwa &bull; Sri Lanka</sub>
 
 </div>
